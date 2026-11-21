@@ -16,4 +16,5 @@
 clear
 rm -rf ./public ./resources
 hugo server -D --buildFuture --port=2022
+#hugo server -D --buildFuture --port=2022 --panicOnWarning
 #sudo hugo server -b http://parohiaparculcalarasi.ro -p 80 -D
